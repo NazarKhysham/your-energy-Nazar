@@ -1,0 +1,11 @@
+/* Base — шрифти, змінні, глобальні стилі */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root{
+  --bg-primary:#f7f7f7;--bg-dark:#1b1b1b;
+  --text-primary:#1b1b1b;--text-light:#f7f7f7;
+  --text-muted:rgba(244,244,244,0.4);--accent:#f4f4f4;
+  --border-light:rgba(244,244,244,0.2);--border-dark:rgba(27,27,27,0.2);
+  --card-bg:#262625;--transition:0.3s ease;
+}
+body{font-family:'DM Sans',sans-serif;background:var(--bg-primary);color:var(--text-primary);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}

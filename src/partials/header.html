@@ -1,0 +1,38 @@
+<header class="header">
+  <div class="container">
+    <div class="header__inner">
+      <a href="/" class="header__logo">YOUR ENERGY</a>
+      <div class="header__nav">
+        <nav class="header__nav-pills">
+          <a href="/" class="header__nav-link active" id="nav-home">Home</a>
+          <a href="./page-2.html" class="header__nav-link" id="nav-favorites">Favorites</a>
+        </nav>
+        <ul class="header__social">
+          <li><a href="https://www.facebook.com/goITclub/" target="_blank" rel="noopener noreferrer" class="header__social-link" aria-label="GoIT on Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H15C13.67 2 12.4 2.53 11.46 3.46C10.53 4.4 10 5.67 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73 14.11 6.48 14.29 6.29C14.48 6.11 14.73 6 15 6H18V2Z"/></svg></a></li>
+          <li><a href="https://www.instagram.com/goitclub/" target="_blank" rel="noopener noreferrer" class="header__social-link" aria-label="GoIT on Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+          <li><a href="https://www.youtube.com/c/GoIT" target="_blank" rel="noopener noreferrer" class="header__social-link" aria-label="GoIT on YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42C22.42 5.95 22.18 5.51 21.84 5.16C21.5 4.81 21.07 4.55 20.6 4.42C18.88 4 12 4 12 4C12 4 5.12 4 3.4 4.46C2.93 4.59 2.5 4.85 2.16 5.2C1.82 5.55 1.58 5.99 1.46 6.46C1.15 8.21 0.99 9.98 1 11.75C0.99 13.54 1.14 15.32 1.46 17.08C1.59 17.54 1.84 17.96 2.18 18.29C2.52 18.63 2.94 18.87 3.4 19C5.12 19.46 12 19.46 12 19.46C12 19.46 18.88 19.46 20.6 19C21.07 18.87 21.5 18.61 21.84 18.26C22.18 17.91 22.42 17.47 22.54 17C22.85 15.27 23.01 13.51 23 11.75C23.01 9.96 22.86 8.18 22.54 6.42Z"/><path d="M9.75 15.02L15.5 11.75L9.75 8.48V15.02Z" fill="white"/></svg></a></li>
+        </ul>
+        <button class="header__burger" id="burger-btn" aria-label="Open menu">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- Mobile overlay -->
+  <div class="mobile-overlay" id="mobile-overlay" style="display:none"></div>
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-menu__close" id="mobile-close" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="mobile-menu__links">
+      <a href="/" class="mobile-menu__link active">Home</a>
+      <a href="./page-2.html" class="mobile-menu__link">Favorites</a>
+    </div>
+    <ul class="mobile-menu__social">
+      <li><a href="https://www.facebook.com/goITclub/" target="_blank" rel="noopener noreferrer" class="mobile-menu__social-link" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H15C13.67 2 12.4 2.53 11.46 3.46C10.53 4.4 10 5.67 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73 14.11 6.48 14.29 6.29C14.48 6.11 14.73 6 15 6H18V2Z"/></svg></a></li>
+      <li><a href="https://www.instagram.com/goitclub/" target="_blank" rel="noopener noreferrer" class="mobile-menu__social-link" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg></a></li>
+      <li><a href="https://www.youtube.com/c/GoIT" target="_blank" rel="noopener noreferrer" class="mobile-menu__social-link" aria-label="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42C22.42 5.95 22.18 5.51 21.84 5.16C21.5 4.81 21.07 4.55 20.6 4.42C18.88 4 12 4 12 4C12 4 5.12 4 3.4 4.46C2.93 4.59 2.5 4.85 2.16 5.2C1.82 5.55 1.58 5.99 1.46 6.46C1.15 8.21 0.99 9.98 1 11.75C0.99 13.54 1.14 15.32 1.46 17.08C1.59 17.54 1.84 17.96 2.18 18.29C2.52 18.63 2.94 18.87 3.4 19C5.12 19.46 12 19.46 12 19.46C12 19.46 18.88 19.46 20.6 19C21.07 18.87 21.5 18.61 21.84 18.26C22.18 17.91 22.42 17.47 22.54 17C22.85 15.27 23.01 13.51 23 11.75C23.01 9.96 22.86 8.18 22.54 6.42Z"/><path d="M9.75 15.02L15.5 11.75L9.75 8.48V15.02Z" fill="white"/></svg></a></li>
+    </ul>
+  </div>
+</header>

@@ -1,0 +1,26 @@
+/* Filter card + Exercise card */
+.filter-card{border-radius:20px;overflow:hidden;position:relative;height:200px;cursor:pointer;transition:transform var(--transition)}
+@media(min-width:768px){.filter-card{height:230px}}
+.filter-card:hover{transform:scale(1.02)}
+.filter-card__img{width:100%;height:100%;object-fit:cover;transition:transform var(--transition)}
+.filter-card:hover .filter-card__img{transform:scale(1.05)}
+.filter-card__overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(180deg,rgba(27,27,27,0.1)0%,rgba(27,27,27,0.5)100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.filter-card__name{font-weight:500;font-size:20px;line-height:1.2;letter-spacing:-0.02em;color:var(--text-light);text-transform:capitalize}
+.filter-card__filter{font-size:14px;line-height:1.43;color:rgba(244,244,244,0.6);text-transform:capitalize}
+/* Exercise card */
+.exercise-card{background:var(--card-bg);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:16px}
+.exercise-card__top{display:flex;align-items:center;justify-content:space-between}
+.exercise-card__top-right{display:flex;align-items:center;gap:12px}
+.exercise-card__badge{background:rgba(244,244,244,0.05);border-radius:8px;padding:4px 8px;font-size:11px;line-height:1.45;letter-spacing:-0.02em;color:rgba(244,244,244,0.6);text-transform:uppercase}
+.exercise-card__rating{display:flex;align-items:center;gap:4px;font-weight:500;font-size:13px;line-height:1.38;color:var(--text-light)}
+.exercise-card__start{background:none;border:none;font-family:inherit;font-weight:500;font-size:14px;line-height:1.29;color:var(--text-light);display:flex;align-items:center;gap:6px;transition:opacity var(--transition);white-space:nowrap}
+.exercise-card__start:hover{opacity:0.7}
+.exercise-card__middle{display:flex;align-items:center;gap:16px}
+.exercise-card__gif{width:64px;height:64px;border-radius:50%;object-fit:cover;border:1px solid rgba(244,244,244,0.1)}
+.exercise-card__name{font-weight:500;font-size:18px;line-height:1.33;letter-spacing:-0.02em;color:var(--text-light);text-transform:capitalize;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:180px}
+.exercise-card__bottom{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.exercise-card__meta{display:flex;flex-direction:column;gap:2px}
+.exercise-card__meta-label{font-size:11px;line-height:1.45;color:rgba(244,244,244,0.4)}
+.exercise-card__meta-value{font-weight:500;font-size:13px;line-height:1.38;color:var(--text-light);text-transform:capitalize}
+.exercise-card__fav{background:none;border:none;color:rgba(244,244,244,0.4);transition:color var(--transition);margin-left:auto}
+.exercise-card__fav:hover,.exercise-card__fav.active{color:#f44336}

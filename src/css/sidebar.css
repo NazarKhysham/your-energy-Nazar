@@ -1,0 +1,27 @@
+/* Sidebar: цитата, BMI, денна норма */
+.sidebar{display:flex;flex-direction:column;gap:20px}
+@media(min-width:768px){.sidebar{flex-direction:row;gap:16px}}
+@media(min-width:1440px){.sidebar{flex-direction:column;width:405px;min-width:405px}}
+/* Quote */
+.quote-card{background:var(--card-bg);border-radius:20px;padding:24px;position:relative;flex:1}
+@media(min-width:1440px){.quote-card{padding:28px}}
+.quote-card__header{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.quote-card__icon{width:40px;height:40px;background:rgba(244,244,244,0.05);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.quote-card__label{font-weight:500;font-size:16px;line-height:1.5;letter-spacing:-0.02em;color:var(--text-light)}
+.quote-card__marks{position:absolute;top:24px;right:24px}
+.quote-card__text{font-size:14px;line-height:1.43;letter-spacing:-0.02em;color:rgba(244,244,244,0.6);margin-bottom:16px}
+.quote-card__author{font-weight:500;font-size:14px;line-height:1.43;letter-spacing:-0.02em;color:var(--text-light)}
+/* BMI */
+.bmi-card{border-radius:20px;overflow:hidden;position:relative;height:200px;flex:1}
+@media(min-width:768px){.bmi-card{height:230px}}
+.bmi-card__img{width:100%;height:100%;object-fit:cover}
+.bmi-card__overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(180deg,rgba(27,27,27,0.3)0%,rgba(27,27,27,0.6)100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.bmi-card__title{font-weight:700;font-size:24px;line-height:1.33;color:var(--text-light)}
+.bmi-card__subtitle{font-size:14px;line-height:1.43;color:rgba(244,244,244,0.6)}
+/* Daily norm */
+.daily-card{background:var(--card-bg);border-radius:20px;padding:24px}
+.daily-card__header{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.daily-card__icon{width:40px;height:40px;background:rgba(244,244,244,0.05);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.daily-card__value{font-weight:700;font-size:24px;line-height:1.33;letter-spacing:-0.02em;color:var(--text-light)}
+.daily-card__label{font-weight:500;font-size:14px;line-height:1.43;color:rgba(244,244,244,0.6)}
+.daily-card__text{font-size:13px;line-height:1.38;letter-spacing:-0.02em;color:rgba(244,244,244,0.4)}

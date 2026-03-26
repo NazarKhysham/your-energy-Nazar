@@ -1,0 +1,39 @@
+<!-- Секція вправ -->
+<section class="exercises">
+  <div class="container">
+    <div class="exercises__header" id="exercises-header">
+      <h2 class="exercises__title">Exercises</h2>
+      <div class="filters" id="filter-tabs"></div>
+    </div>
+    <div class="exercises__layout">
+      <!-- Sidebar: цитата + BMI + денна норма -->
+      <div class="sidebar" id="exercises-sidebar">
+        <div class="quote-card" id="quote-card"></div>
+        <div class="bmi-card">
+          <img class="bmi-card__img" src="https://images.unsplash.com/photo-1552848031-326ec03fe2ec?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwzfHxmaXRuZXNzJTIwd29tZW4lMjB3b3Jrb3V0JTIwZ3ltJTIwdHJhaW5pbmd8ZW58MHx8fHwxNzc0NTM0MTUzfDA&ixlib=rb-4.1.0&q=85" alt="BMI Calculator" loading="lazy" width="400" height="230" />
+          <div class="bmi-card__overlay">
+            <span class="bmi-card__title">BMI</span>
+            <span class="bmi-card__subtitle">Calculator</span>
+          </div>
+        </div>
+        <div class="daily-card">
+          <div class="daily-card__header">
+            <div class="daily-card__icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f7f7f7" stroke-width="2"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 7.65l.78.77L12 20.64l7.64-7.64.78-.77a5.4 5.4 0 0 0 0-7.65z"/></svg>
+            </div>
+            <div>
+              <div class="daily-card__value">110 min</div>
+              <div class="daily-card__label">Daily norm of sports</div>
+            </div>
+          </div>
+          <p class="daily-card__text">The World Health Organization recommends at least 150 minutes of moderate-intensity aerobic physical activity per week for adults.</p>
+        </div>
+      </div>
+      <!-- Контент: картки категорій або вправ -->
+      <div class="filters-grid">
+        <div id="exercises-content"></div>
+        <div class="pagination" id="exercises-pagination"></div>
+      </div>
+    </div>
+  </div>
+</section>

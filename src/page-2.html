@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Energy | Favorites</title>
+    <link rel="icon" href="./public/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <load src="./partials/header.html" />
+
+    <main class="favorites">
+      <div class="container">
+        <h1 class="favorites__title">Favorites</h1>
+        <div class="exercises__layout">
+          <!-- Sidebar: цитата + BMI + денна норма -->
+          <div class="sidebar" id="exercises-sidebar">
+            <div class="quote-card" id="quote-card"></div>
+            <div class="daily-card">
+              <div class="daily-card__header">
+                <div class="daily-card__icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f7f7f7" stroke-width="2"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 7.65l.78.77L12 20.64l7.64-7.64.78-.77a5.4 5.4 0 0 0 0-7.65z"/></svg>
+                </div>
+                <div>
+                  <div class="daily-card__value">110 min</div>
+                  <div class="daily-card__label">Daily norm of sports</div>
+                </div>
+              </div>
+              <p class="daily-card__text">The World Health Organization recommends at least 150 minutes of moderate-intensity aerobic physical activity per week for adults.</p>
+            </div>
+          </div>
+          <!-- Контент обраних вправ -->
+          <div class="filters-grid" style="flex:1">
+            <div id="favorites-content"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <load src="./partials/footer.html" />
+
+    <script type="module" src="./page-2.js"></script>
+  </body>
+</html>
