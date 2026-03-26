@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Energy | Fitness Exercises</title>
+    <link rel="icon" href="/your-energy-Nazar/assets/favicon-CeQOeTy0.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="/your-energy-Nazar/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/your-energy-Nazar/assets/modal-D9KSA9Y_.js">
+    <link rel="stylesheet" crossorigin href="/your-energy-Nazar/assets/modal-M8wIw9GE.css">
+  </head>
+  <body>
+    <header class="header">
+  <div class="container">
+    <div class="header__inner">
+      <a href="/" class="header__logo">YOUR ENERGY</a>
+      <div class="header__nav">
+        <nav class="header__nav-pills">
+          <a href="/" class="header__nav-link active" id="nav-home">Home</a>
+          <a href="./page-2.html" class="header__nav-link" id="nav-favorites">Favorites</a>
+        </nav>
+        <ul class="header__social">
+          <li><a href="https://www.facebook.com/goITclub/" target="_blank" rel="noopener noreferrer" class="header__social-link" aria-label="GoIT on Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H15C13.67 2 12.4 2.53 11.46 3.46C10.53 4.4 10 5.67 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73 14.11 6.48 14.29 6.29C14.48 6.11 14.73 6 15 6H18V2Z"/></svg></a></li>
+          <li><a href="https://www.instagram.com/goitclub/" target="_blank" rel="noopener noreferrer" class="header__social-link" aria-label="GoIT on Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+          <li><a href="https://www.youtube.com/c/GoIT" target="_blank" rel="noopener noreferrer" class="header__social-link" aria-label="GoIT on YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42C22.42 5.95 22.18 5.51 21.84 5.16C21.5 4.81 21.07 4.55 20.6 4.42C18.88 4 12 4 12 4C12 4 5.12 4 3.4 4.46C2.93 4.59 2.5 4.85 2.16 5.2C1.82 5.55 1.58 5.99 1.46 6.46C1.15 8.21 0.99 9.98 1 11.75C0.99 13.54 1.14 15.32 1.46 17.08C1.59 17.54 1.84 17.96 2.18 18.29C2.52 18.63 2.94 18.87 3.4 19C5.12 19.46 12 19.46 12 19.46C12 19.46 18.88 19.46 20.6 19C21.07 18.87 21.5 18.61 21.84 18.26C22.18 17.91 22.42 17.47 22.54 17C22.85 15.27 23.01 13.51 23 11.75C23.01 9.96 22.86 8.18 22.54 6.42Z"/><path d="M9.75 15.02L15.5 11.75L9.75 8.48V15.02Z" fill="white"/></svg></a></li>
+        </ul>
+        <button class="header__burger" id="burger-btn" aria-label="Open menu">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- Mobile overlay -->
+  <div class="mobile-overlay" id="mobile-overlay" style="display:none"></div>
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-menu__close" id="mobile-close" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="mobile-menu__links">
+      <a href="/" class="mobile-menu__link active">Home</a>
+      <a href="./page-2.html" class="mobile-menu__link">Favorites</a>
+    </div>
+    <ul class="mobile-menu__social">
+      <li><a href="https://www.facebook.com/goITclub/" target="_blank" rel="noopener noreferrer" class="mobile-menu__social-link" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H15C13.67 2 12.4 2.53 11.46 3.46C10.53 4.4 10 5.67 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73 14.11 6.48 14.29 6.29C14.48 6.11 14.73 6 15 6H18V2Z"/></svg></a></li>
+      <li><a href="https://www.instagram.com/goitclub/" target="_blank" rel="noopener noreferrer" class="mobile-menu__social-link" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg></a></li>
+      <li><a href="https://www.youtube.com/c/GoIT" target="_blank" rel="noopener noreferrer" class="mobile-menu__social-link" aria-label="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42C22.42 5.95 22.18 5.51 21.84 5.16C21.5 4.81 21.07 4.55 20.6 4.42C18.88 4 12 4 12 4C12 4 5.12 4 3.4 4.46C2.93 4.59 2.5 4.85 2.16 5.2C1.82 5.55 1.58 5.99 1.46 6.46C1.15 8.21 0.99 9.98 1 11.75C0.99 13.54 1.14 15.32 1.46 17.08C1.59 17.54 1.84 17.96 2.18 18.29C2.52 18.63 2.94 18.87 3.4 19C5.12 19.46 12 19.46 12 19.46C12 19.46 18.88 19.46 20.6 19C21.07 18.87 21.5 18.61 21.84 18.26C22.18 17.91 22.42 17.47 22.54 17C22.85 15.27 23.01 13.51 23 11.75C23.01 9.96 22.86 8.18 22.54 6.42Z"/><path d="M9.75 15.02L15.5 11.75L9.75 8.48V15.02Z" fill="white"/></svg></a></li>
+    </ul>
+  </div>
+</header>
+
+
+    <main>
+      <!-- Hero секція -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__inner">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <svg class="hero__title-icon" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="1.5" fill="currentColor"/><line x1="12" y1="2" x2="12" y2="22" stroke="currentColor" stroke-width="1"/><line x1="2" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="1"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07" stroke="currentColor" stroke-width="1"/><line x1="19.07" y1="4.93" x2="4.93" y2="19.07" stroke="currentColor" stroke-width="1"/></svg>
+          Get <em>Body</em> in shape, Stay healthy
+        </h1>
+        <p class="hero__text">Transform your physique and embrace a healthier lifestyle with our comprehensive fitness and nutrition support.</p>
+      </div>
+      <div class="hero__aside">
+        <img class="hero__aside-img" src="https://images.pexels.com/photos/5538209/pexels-photo-5538209.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Yoga stretching" loading="lazy" width="200" height="120" />
+        <div class="hero__tags">
+          <span class="hero__tag">#Sport</span>
+          <span class="hero__tag">#Healthy</span>
+          <span class="hero__tag">#Workout</span>
+          <span class="hero__tag">#Diet</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__banner">
+      <img src="https://images.unsplash.com/photo-1770270402445-b72169c6e48a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxmaXRuZXNzJTIwcGFydG5lciUyMGhpZ2glMjBmaXZlJTIwZXhlcmNpc2UlMjBvdXRkb29yfGVufDB8fHx8MTc3NDUzNDE1Nnww&ixlib=rb-4.1.0&q=85" alt="Fitness training" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+      <!-- Секція вправ -->
+<section class="exercises">
+  <div class="container">
+    <div class="exercises__header" id="exercises-header">
+      <h2 class="exercises__title">Exercises</h2>
+      <div class="filters" id="filter-tabs"></div>
+    </div>
+    <div class="exercises__layout">
+      <!-- Sidebar: цитата + BMI + денна норма -->
+      <div class="sidebar" id="exercises-sidebar">
+        <div class="quote-card" id="quote-card"></div>
+        <div class="bmi-card">
+          <img class="bmi-card__img" src="https://images.unsplash.com/photo-1552848031-326ec03fe2ec?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwzfHxmaXRuZXNzJTIwd29tZW4lMjB3b3Jrb3V0JTIwZ3ltJTIwdHJhaW5pbmd8ZW58MHx8fHwxNzc0NTM0MTUzfDA&ixlib=rb-4.1.0&q=85" alt="BMI Calculator" loading="lazy" width="400" height="230" />
+          <div class="bmi-card__overlay">
+            <span class="bmi-card__title">BMI</span>
+            <span class="bmi-card__subtitle">Calculator</span>
+          </div>
+        </div>
+        <div class="daily-card">
+          <div class="daily-card__header">
+            <div class="daily-card__icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f7f7f7" stroke-width="2"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 7.65l.78.77L12 20.64l7.64-7.64.78-.77a5.4 5.4 0 0 0 0-7.65z"/></svg>
+            </div>
+            <div>
+              <div class="daily-card__value">110 min</div>
+              <div class="daily-card__label">Daily norm of sports</div>
+            </div>
+          </div>
+          <p class="daily-card__text">The World Health Organization recommends at least 150 minutes of moderate-intensity aerobic physical activity per week for adults.</p>
+        </div>
+      </div>
+      <!-- Контент: картки категорій або вправ -->
+      <div class="filters-grid">
+        <div id="exercises-content"></div>
+        <div class="pagination" id="exercises-pagination"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__left">
+        <a href="/" class="footer__logo">YOUR ENERGY</a>
+        <ul class="footer__social">
+          <li><a href="https://www.facebook.com/goITclub/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GoIT on Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H15C13.67 2 12.4 2.53 11.46 3.46C10.53 4.4 10 5.67 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73 14.11 6.48 14.29 6.29C14.48 6.11 14.73 6 15 6H18V2Z"/></svg></a></li>
+          <li><a href="https://www.instagram.com/goitclub/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GoIT on Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+          <li><a href="https://www.youtube.com/c/GoIT" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GoIT on YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42C22.42 5.95 22.18 5.51 21.84 5.16C21.5 4.81 21.07 4.55 20.6 4.42C18.88 4 12 4 12 4C12 4 5.12 4 3.4 4.46C2.93 4.59 2.5 4.85 2.16 5.2C1.82 5.55 1.58 5.99 1.46 6.46C1.15 8.21 0.99 9.98 1 11.75C0.99 13.54 1.14 15.32 1.46 17.08C1.59 17.54 1.84 17.96 2.18 18.29C2.52 18.63 2.94 18.87 3.4 19C5.12 19.46 12 19.46 12 19.46C12 19.46 18.88 19.46 20.6 19C21.07 18.87 21.5 18.61 21.84 18.26C22.18 17.91 22.42 17.47 22.54 17C22.85 15.27 23.01 13.51 23 11.75C23.01 9.96 22.86 8.18 22.54 6.42Z"/><path d="M9.75 15.02L15.5 11.75L9.75 8.48V15.02Z" fill="white"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="footer__center">
+        <p class="footer__slogan">Transforming your <em>body</em> shape with us</p>
+      </div>
+      <div class="footer__right">
+        <p class="subscribe__title">Subscribe and learn about new exercises!</p>
+        <form class="subscribe__form" id="subscribe-form">
+          <input type="email" class="subscribe__input" id="subscribe-email" placeholder="Email" required />
+          <p class="subscribe__error" id="subscribe-error" style="display:none;color:#f44336;font-size:12px"></p>
+          <button type="submit" class="subscribe__btn">Subscribe</button>
+        </form>
+        <p class="subscribe__msg" id="subscribe-msg" style="display:none"></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copyright">Your Energy. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#privacy" class="footer__link">Privacy Policy</a>
+        <span class="footer__links-sep">/</span>
+        <a href="#terms" class="footer__link">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<button class="scroll-top" id="scroll-top-btn" aria-label="Scroll to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12L12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+
+  </body>
+</html>
